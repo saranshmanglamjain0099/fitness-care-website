@@ -21,11 +21,6 @@ export const fitnessCare: GymProfile = {
     alt: 'Fitness Care 3D metallic crest logo',
     rimColor: '#D4FF3F',
   },
-  ownerAvatar: {
-    imageUrl: '/clients/fitness-care/owner-avatar.png',
-    alt: 'Fitness Care founder avatar pointing toward the 3D Fitness Care emblem',
-    caption: 'Founder & Head Coach — Fitness Care, Surat',
-  },
   seo: {
     title: 'Fitness Care Surat | Best Strength, Cardio, Zumba & Personal Training Gym',
     description:
